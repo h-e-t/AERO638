@@ -1,0 +1,1 @@
+installaddon("smlink-r2025b-win64.zip")
